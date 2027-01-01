@@ -1,0 +1,10 @@
+.DS_Store
+.env*
+previous/
+service
+check.m
+*.app/
+*.pkg
+*.zip
+*.dSYM/
+.wrangler/

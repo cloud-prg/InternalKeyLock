@@ -1,0 +1,7 @@
+<plist version="1.0"><dict>
+<key>Label</key><string>local.internalkeylock.service</string>
+<key>ProgramArguments</key><array><string>/Library/PrivilegedHelperTools/local.internalkeylock.service</string></array>
+<key>MachServices</key><dict><key>local.internalkeylock.service</key><true/></dict>
+<key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
+<key>ProcessType</key><string>Interactive</string>
+</dict></plist>
